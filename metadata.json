@@ -1,0 +1,6 @@
+{
+  "name": "No Pain No Gain Fitness",
+  "description": "An ultra-premium, high-impact gym website for NO PAIN NO GAIN featuring athletic training programs, interactive calorie & macro calculator, VIP pass generator, member transformations, and 24/7 facility access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
