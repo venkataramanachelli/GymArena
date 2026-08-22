@@ -27,9 +27,9 @@ export const Navbar: React.FC<NavbarProps> = ({ config, onOpenBooking, onOpenCon
 
   const navLinks = [
     { label: 'Home', href: '#hero' },
-    { label: 'The Doctrine', href: '#about' },
+    { label: 'The Standard', href: '#about' },
     { label: 'Programs', href: '#services' },
-    { label: 'Why NPNG', href: '#why-us' },
+    { label: 'Why Us', href: '#why-us' },
     { label: 'Memberships', href: '#pricing' },
     { label: 'Calculator', href: '#fitness-calculator' },
     { label: 'Transformations', href: '#testimonials' },

@@ -25,7 +25,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ config, onOpenBookin
         {/* Section Header */}
         <div className="max-w-3xl mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-[11px] font-mono font-bold tracking-[0.2em] text-lime-400 uppercase mb-4">
-            ⚡ THE NO PAIN NO GAIN DOCTRINE
+            ⚡ THE FITNESS TRACK DOCTRINE
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white uppercase font-display leading-[1.05] tracking-tight mb-6">
             WHERE SWEAT FORGES SUPREMACY.

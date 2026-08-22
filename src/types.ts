@@ -9,6 +9,8 @@ export interface GymConfig {
   priceStarter: number;
   pricePerformance: number;
   priceElite: number;
+  trainerFeeMonthly: number;
+  trainerFee3Months: number;
   currencySymbol: string;
   openingHoursWeekdays: string;
   openingHoursSunday: string;

@@ -1,38 +1,42 @@
 import { GymConfig, ServiceItem, PricingTier, Testimonial, FAQItem, Trainer } from '../types';
 
 export const DEFAULT_GYM_CONFIG: GymConfig = {
-  gymName: 'NO PAIN NO GAIN',
-  tagline: 'SACRIFICE TODAY. CONQUER TOMORROW.',
-  city: 'Austin',
-  state: 'TX',
-  address: '400 S Congress Ave, Suite 100, Austin, TX 78704',
-  phone: '+1 (512) 555-0199',
-  email: 'join@nopainnogain.fit',
-  priceStarter: 69,
-  pricePerformance: 129,
-  priceElite: 249,
-  currencySymbol: '$',
-  openingHoursWeekdays: '24/7 Keyless Access (Staffed 5AM – 11PM)',
-  openingHoursSunday: '24/7 Keyless Access (Staffed 6AM – 9PM)',
+  gymName: 'FITNESS TRACK',
+  tagline: 'TRACK YOUR PROGRESS. FORGE YOUR STRENGTH.',
+  city: 'Visakhapatnam',
+  state: 'AP',
+  address: 'Kommadi Junction, Visakhapatnam, Andhra Pradesh 530048',
+  phone: '8639666678',
+  email: 'venkataramanachelli67@gmail.com',
+  priceStarter: 2000,
+  pricePerformance: 6500,
+  priceElite: 10000,
+  trainerFeeMonthly: 2000,
+  trainerFee3Months: 2000,
+  currencySymbol: '₹',
+  openingHoursWeekdays: '24/7 Access (Staffed 5:30 AM – 10:30 PM)',
+  openingHoursSunday: '24/7 Access (Staffed 6:00 AM – 9:00 PM)',
 };
 
 export const SERVICES_DATA: ServiceItem[] = [
   {
     id: 'personal-training',
     title: 'Personal Training',
-    tagline: '1-on-1 Dedicated Coaching',
-    description: 'One-on-one coaching designed around your body, goals, fitness level, and schedule. Get expert guidance, accountability, and a training plan built for you.',
+    tagline: '1-on-1 Dedicated Coaching • ₹2,000/mo',
+    description: 'One-on-one dedicated coaching starting at ₹2,000/month (or 3-Month Transformation Package at ₹2,000/mo). Get expert form guidance, accountability, and customized progression built around you.',
     fullDetails: [
+      'Dedicated 1-on-1 certified trainer on the floor',
+      'Affordable transparent fee: ₹2,000 monthly / ₹2,000 per month for 3 months',
       'Comprehensive movement & biometric baseline screening',
       'Custom periodized programming adapted weekly',
       'Real-time form correction & injury-prevention protocols',
       'Direct WhatsApp access to your designated master trainer',
-      'Integrated nutrition, sleep & recovery tracking'
+      'Integrated nutrition, diet chart & recovery tracking'
     ],
     image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800&auto=format&fit=crop',
-    alt: 'Personal trainer coaching an athlete during strength training at Apex Athletic Club',
-    badge: '1-on-1 Coaching',
-    ctaText: 'LEARN MORE',
+    alt: 'Personal trainer coaching an athlete during strength training at Fitness Track',
+    badge: '₹2,000 / Mo Coaching',
+    ctaText: 'EXPLORE TRAINER PLANS',
     targetGoal: 'Personalized Progression',
     intensity: 'Custom'
   },
@@ -224,8 +228,8 @@ export const FAQ_DATA: FAQItem[] = [
   {
     id: 'faq-2',
     category: 'Training',
-    question: 'Do you offer personal training?',
-    answer: 'Yes. Personal training can be structured around your goals, fitness level, schedule, and experience. Every client begins with a comprehensive movement screen and body composition assessment before being matched with a certified strength specialist.'
+    question: 'How much is the Personal Trainer fee?',
+    answer: 'Personal training is ₹2,000 per month (and ₹2,000/month for a structured 3-Month Transformation Program). It includes dedicated 1-on-1 coaching on the floor, custom daily workout routines, real-time posture correction, diet charts, and bi-weekly InBody body composition tracking.'
   },
   {
     id: 'faq-3',

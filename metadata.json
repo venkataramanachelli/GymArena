@@ -1,6 +1,6 @@
 {
-  "name": "No Pain No Gain Fitness",
-  "description": "An ultra-premium, high-impact gym website for NO PAIN NO GAIN featuring athletic training programs, interactive calorie & macro calculator, VIP pass generator, member transformations, and 24/7 facility access.",
+  "name": "Fitness Track",
+  "description": "An elite fitness and strength training gym website for FITNESS TRACK in Kommadi, Visakhapatnam featuring transparent membership plans in Indian Rupees (₹), ₹2,000/month personal trainer coaching, calorie & 1RM calculators, VIP 1-day pass generator, and direct WhatsApp support.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

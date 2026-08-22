@@ -24,10 +24,14 @@ import { Sparkles, Ticket } from 'lucide-react';
 export default function App() {
   const [isLoading, setIsLoading] = useState(true);
   const [config, setConfig] = useState<GymConfig>(() => {
-    const saved = localStorage.getItem('apex_gym_config');
+    const saved = localStorage.getItem('fitness_track_config');
     if (saved) {
       try {
-        return JSON.parse(saved);
+        const parsed = JSON.parse(saved);
+        if (parsed.gymName === 'Apex Athletic Club' || parsed.gymName === 'NO PAIN NO GAIN') {
+          return DEFAULT_GYM_CONFIG;
+        }
+        return { ...DEFAULT_GYM_CONFIG, ...parsed };
       } catch {
         return DEFAULT_GYM_CONFIG;
       }
@@ -47,7 +51,7 @@ export default function App() {
 
   const handleSaveConfig = (newConfig: GymConfig) => {
     setConfig(newConfig);
-    localStorage.setItem('apex_gym_config', JSON.stringify(newConfig));
+    localStorage.setItem('fitness_track_config', JSON.stringify(newConfig));
   };
 
   const handleOpenBooking = (goal?: string) => {
@@ -156,7 +160,7 @@ export default function App() {
       />
 
       {/* Floating Action Button for Instant Free VIP Pass */}
-      <div className="fixed bottom-6 right-6 z-30 flex flex-col items-end gap-2.5">
+      <div className="fixed bottom-6 right-6 z-30">
         <button
           onClick={() => handleOpenBooking()}
           id="floating-vip-trigger"

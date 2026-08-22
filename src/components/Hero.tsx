@@ -12,8 +12,8 @@ interface HeroProps {
 export const Hero: React.FC<HeroProps> = ({ config, onOpenBooking }) => {
   const stats = [
     { value: '5,000+', label: 'Workouts Crushed', icon: Flame, change: '+18% this month' },
-    { value: '500+', label: 'Elite Athletes', icon: Users, change: 'Austin, TX' },
-    { value: '12+', label: 'Master Coaches', icon: Trophy, change: 'CSCS & NASM' },
+    { value: '500+', label: 'Active Athletes', icon: Users, change: 'Kommadi, Vizag' },
+    { value: '12+', label: 'Master Coaches', icon: Trophy, change: 'Certified Experts' },
     { value: '24/7', label: 'Uncut Access', icon: Clock, change: 'Keyless biometric' },
   ];
 
@@ -21,14 +21,14 @@ export const Hero: React.FC<HeroProps> = ({ config, onOpenBooking }) => {
     <section
       id="hero"
       aria-label="Hero Section"
-      className="relative min-h-[95vh] lg:min-h-screen flex items-center justify-center pt-28 pb-16 lg:py-0 overflow-hidden bg-[#07080a]"
+      className="relative min-h-screen flex items-center justify-center pt-24 pb-12 lg:pt-28 lg:pb-16 overflow-hidden bg-[#07080a]"
     >
       {/* Cinematic Background with Dynamic High-Contrast Dramatic Lighting */}
       <div className="absolute inset-0 z-0">
         <img
           src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2000&auto=format&fit=crop"
-          alt={`Elite athletic training at ${config.gymName} in ${config.city}`}
-          className="w-full h-full object-cover object-center brightness-[0.32] contrast-[1.3] scale-105"
+          alt={`Elite athletic training at ${config.gymName} in Kommadi, Visakhapatnam`}
+          className="w-full h-full object-cover object-center brightness-[0.32] contrast-[1.3]"
         />
         {/* Layered cinematic vignettes */}
         <div className="absolute inset-0 bg-gradient-to-t from-[#07080a] via-[#07080a]/75 to-[#07080a]/40" />
@@ -45,26 +45,26 @@ export const Hero: React.FC<HeroProps> = ({ config, onOpenBooking }) => {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-zinc-900/90 border border-lime-400/30 backdrop-blur-xl mb-6 shadow-[0_0_20px_rgba(163,230,53,0.15)]"
+            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/90 border border-lime-400/30 backdrop-blur-xl mb-5 shadow-[0_0_20px_rgba(163,230,53,0.15)]"
           >
             <span className="flex h-2 w-2 relative">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-lime-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-lime-400"></span>
             </span>
-            <span className="text-[11px] sm:text-xs font-bold tracking-[0.2em] text-lime-400 uppercase font-mono">
-              THE ULTIMATE IRON ARENA IN {config.city.toUpperCase()}
+            <span className="text-[10px] sm:text-xs font-bold tracking-[0.18em] text-lime-400 uppercase font-mono">
+              PREMIER FITNESS ARENA • KOMMADI, VISAKHAPATNAM
             </span>
           </motion.div>
 
-          {/* Main H1 Heading */}
+          {/* Main H1 Heading - Adjusted for pristine laptop & desktop full-screen visibility */}
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-black tracking-tight text-white uppercase font-display leading-[0.9] text-balance mb-6"
+            className="text-4xl sm:text-6xl md:text-7xl lg:text-7xl xl:text-8xl font-black tracking-tight text-white uppercase font-display leading-[1.0] text-center mb-5"
           >
-            NO PAIN. <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-lime-400 via-lime-300 to-emerald-400 glow-lime-text">
+            <span className="inline-block">NO PAIN.</span>{' '}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-lime-400 via-lime-300 to-emerald-400 glow-lime-text inline-block">
               NO GAIN.
             </span>
           </motion.h1>
@@ -74,9 +74,9 @@ export const Hero: React.FC<HeroProps> = ({ config, onOpenBooking }) => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-base sm:text-xl md:text-2xl text-zinc-300 max-w-2xl font-medium leading-relaxed mb-4 text-balance font-sans"
+            className="text-sm sm:text-base md:text-lg lg:text-xl text-zinc-300 max-w-2xl font-medium leading-relaxed mb-4 text-center font-sans"
           >
-            Zero shortcuts. Pure discipline. <span className="text-white font-bold">{config.gymName}</span> is {config.city}'s premier training sanctuary for strength, conditioning, and unstoppable body transformations.
+            Zero shortcuts. Pure discipline. <span className="text-white font-bold">{config.gymName}</span> is Visakhapatnam's premier training sanctuary for strength, conditioning, and unstoppable body transformations in Kommadi.
           </motion.p>
 
           {/* Athletic Tagline Bar */}
@@ -84,7 +84,7 @@ export const Hero: React.FC<HeroProps> = ({ config, onOpenBooking }) => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.25 }}
-            className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-xs font-mono text-zinc-400 mb-10"
+            className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-xs font-mono text-zinc-400 mb-8"
           >
             <span className="px-2.5 py-1 rounded bg-zinc-900/80 border border-zinc-800 text-zinc-300">
               ⚡ ELEIKO OLYMPIC PLATFORMS
@@ -102,7 +102,7 @@ export const Hero: React.FC<HeroProps> = ({ config, onOpenBooking }) => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto mb-16"
+            className="flex flex-col sm:flex-row items-center gap-3.5 w-full sm:w-auto mb-10 sm:mb-12"
           >
             <button
               onClick={onOpenBooking}
@@ -136,11 +136,11 @@ export const Hero: React.FC<HeroProps> = ({ config, onOpenBooking }) => {
                 <div
                   key={idx}
                   id={`stat-card-${idx}`}
-                  className="glass-panel p-4 sm:p-5 rounded-2xl flex flex-col items-center justify-center text-center group hover:border-lime-400/50 transition-all duration-300"
+                  className="glass-panel p-3.5 sm:p-4 rounded-2xl flex flex-col items-center justify-center text-center group hover:border-lime-400/50 transition-all duration-300"
                 >
                   <div className="flex items-center gap-1.5 mb-1">
                     <Icon className="w-4 h-4 text-lime-400 group-hover:scale-110 transition-transform" />
-                    <span className="text-3xl sm:text-4xl font-extrabold text-white font-impact tracking-tight">
+                    <span className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white font-impact tracking-tight">
                       {stat.value}
                     </span>
                   </div>

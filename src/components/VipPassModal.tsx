@@ -204,7 +204,7 @@ export const VipPassModal: React.FC<VipPassModalProps> = ({
                       <Phone className="w-4 h-4 text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2" />
                       <input
                         type="tel"
-                        placeholder="+1 (512) 000-0000"
+                        placeholder="+91 86396 66678"
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         className="w-full pl-10 pr-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-white placeholder:text-zinc-600 focus:outline-none focus:border-lime-400"
@@ -231,15 +231,17 @@ export const VipPassModal: React.FC<VipPassModalProps> = ({
 
                   <div>
                     <label className="block text-xs font-mono font-bold uppercase text-zinc-400 mb-1.5">
-                      Primary Goal
+                      Primary Interest / Goal
                     </label>
                     <select
                       value={goal}
                       onChange={(e) => setGoal(e.target.value)}
                       className="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-lime-400"
                     >
+                      <option value="Personal Training (₹2,000/mo)">Personal Training (₹2,000/mo)</option>
+                      <option value="3 Months Transformation Coaching">3 Months Transformation Coaching</option>
+                      <option value="Gym Floor Membership">Gym Floor Membership</option>
                       <option value="Strength & Conditioning">Strength & Conditioning</option>
-                      <option value="Personal Coaching">Personal Coaching</option>
                       <option value="Muscle Building">Muscle Building</option>
                       <option value="Weight Loss & Fat Loss">Weight Loss & Fat Loss</option>
                       <option value="Functional Longevity">Functional Longevity</option>

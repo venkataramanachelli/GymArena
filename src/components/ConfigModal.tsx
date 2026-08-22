@@ -144,9 +144,9 @@ export const ConfigModal: React.FC<ConfigModalProps> = ({
             {/* Pricing Config */}
             <div className="pt-2 border-t border-zinc-800">
               <label className="block text-xs font-mono font-bold uppercase text-zinc-400 mb-2">
-                Monthly Pricing & Currency
+                Membership Pricing & Currency
               </label>
-              <div className="grid grid-cols-4 gap-2">
+              <div className="grid grid-cols-4 gap-2 mb-3">
                 <div>
                   <span className="text-[10px] font-mono text-zinc-500 block mb-1">CURRENCY</span>
                   <input
@@ -157,7 +157,7 @@ export const ConfigModal: React.FC<ConfigModalProps> = ({
                   />
                 </div>
                 <div>
-                  <span className="text-[10px] font-mono text-zinc-500 block mb-1">STARTER</span>
+                  <span className="text-[10px] font-mono text-zinc-500 block mb-1">1 MONTH</span>
                   <input
                     type="number"
                     value={formData.priceStarter}
@@ -166,7 +166,7 @@ export const ConfigModal: React.FC<ConfigModalProps> = ({
                   />
                 </div>
                 <div>
-                  <span className="text-[10px] font-mono text-zinc-500 block mb-1">PERFORM</span>
+                  <span className="text-[10px] font-mono text-zinc-500 block mb-1">6 MONTHS</span>
                   <input
                     type="number"
                     value={formData.pricePerformance}
@@ -175,11 +175,35 @@ export const ConfigModal: React.FC<ConfigModalProps> = ({
                   />
                 </div>
                 <div>
-                  <span className="text-[10px] font-mono text-zinc-500 block mb-1">ELITE</span>
+                  <span className="text-[10px] font-mono text-zinc-500 block mb-1">1 YEAR</span>
                   <input
                     type="number"
                     value={formData.priceElite}
                     onChange={(e) => setFormData({ ...formData, priceElite: Number(e.target.value) })}
+                    className="w-full px-3 py-2 rounded-xl bg-zinc-950 border border-zinc-800 text-xs text-white text-center focus:border-lime-400"
+                  />
+                </div>
+              </div>
+
+              <label className="block text-xs font-mono font-bold uppercase text-zinc-400 mb-2">
+                Personal Trainer Fees
+              </label>
+              <div className="grid grid-cols-2 gap-2">
+                <div>
+                  <span className="text-[10px] font-mono text-zinc-500 block mb-1">TRAINER (1 MONTH)</span>
+                  <input
+                    type="number"
+                    value={formData.trainerFeeMonthly || 2000}
+                    onChange={(e) => setFormData({ ...formData, trainerFeeMonthly: Number(e.target.value) })}
+                    className="w-full px-3 py-2 rounded-xl bg-zinc-950 border border-zinc-800 text-xs text-white text-center focus:border-lime-400"
+                  />
+                </div>
+                <div>
+                  <span className="text-[10px] font-mono text-zinc-500 block mb-1">TRAINER (3 MONTHS / MO)</span>
+                  <input
+                    type="number"
+                    value={formData.trainerFee3Months || 2000}
+                    onChange={(e) => setFormData({ ...formData, trainerFee3Months: Number(e.target.value) })}
                     className="w-full px-3 py-2 rounded-xl bg-zinc-950 border border-zinc-800 text-xs text-white text-center focus:border-lime-400"
                   />
                 </div>
